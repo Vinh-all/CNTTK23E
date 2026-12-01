@@ -189,16 +189,16 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\lishm\\.nuget\\packages\\": {}
+    "E:\\NuGet\\Packages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\InvoiceManagementSystem\\Backend\\InvoiceManagementSystem.Api\\InvoiceManagementSystem.Api.csproj",
+      "projectUniqueName": "E:\\CNTTK23E\\Lý A Vinh - dtc245200194\\InvoiceManagementSystem\\backend\\InvoiceManagementSystem.Api\\InvoiceManagementSystem.Api.csproj",
       "projectName": "InvoiceManagementSystem.Api",
-      "projectPath": "E:\\InvoiceManagementSystem\\Backend\\InvoiceManagementSystem.Api\\InvoiceManagementSystem.Api.csproj",
-      "packagesPath": "C:\\Users\\lishm\\.nuget\\packages\\",
-      "outputPath": "E:\\InvoiceManagementSystem\\Backend\\InvoiceManagementSystem.Api\\obj\\",
+      "projectPath": "E:\\CNTTK23E\\Lý A Vinh - dtc245200194\\InvoiceManagementSystem\\backend\\InvoiceManagementSystem.Api\\InvoiceManagementSystem.Api.csproj",
+      "packagesPath": "E:\\NuGet\\Packages",
+      "outputPath": "E:\\CNTTK23E\\Lý A Vinh - dtc245200194\\InvoiceManagementSystem\\backend\\InvoiceManagementSystem.Api\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\lishm\\AppData\\Roaming\\NuGet\\NuGet.Config"
